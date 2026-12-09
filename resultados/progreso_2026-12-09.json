@@ -73,11 +73,20 @@
   "channel": "Etternitum",
   "subs": 12200,
   "date": "2026-11-27",
-  "views": 1020207,
+  "views": 1044745,
   "outlier": 24.6,
   "title": "Si el Diablo Existe, Tiene Esta Cara",
   "variant": "Si el Diablo existe tiene esta cara",
-  "status": "pending"
+  "status": "pasa",
+  "competidores_es": 3,
+  "nota": "Tema: alegoría de Satán de Ludwik Stasiak. Competidores ES (ultimos 7-8 dias, todos con pocas vistas): Nexo Actual (546 vistas, mismo titulo), Javi Pellegrin (19.5k), D.S Creepypastas (39, creepypasta). Versiones en ingles recientes: Todo el aRTE Y oCULTO (891) y Arte secreto (2.2k), no exitosas. Canal no monetizado. RPM de video 0.26 (rango 0.04-2.45); canal 1.28.",
+  "en": "existe en ingles pero sin exito (891 y 2220 vistas, copias de los ultimos 7 dias)",
+  "rpm": 0.26,
+  "rpm_fuente": "video",
+  "monetizado": false,
+  "idioma_canal": "es",
+  "faceless": true,
+  "pais_top": "Spain"
  },
  {
   "videoId": "w4jY4sFu0wU",
@@ -89,7 +98,10 @@
   "outlier": 23.6,
   "title": "Cómo Irán y Oriente Medio cosechan millones de toneladas de fruta",
   "variant": "cosecha de fruta Irán millones de toneladas",
-  "status": "pending"
+  "status": "descartado",
+  "competidores_es": 7,
+  "nota": "Tema saturado en español en 12 meses: Máquinas y Fábricas (3 vídeos, uno con 262k), FAZENDA FELIZ, T99 - Discover, Así Se Produce, Ton 98 Discovery, Terran Works, Next Gen Manufacturing; además Mundo Ganadero (títulos en inglés, 2.2M) y Agro Creativo Mex. Original en inglés con éxito (Tony 98 Discovery 2.06M).",
+  "en": "si (Tony 98 - Discovery 2.06M vistas; Mundo Ganadero 2.19M)"
  },
  {
   "videoId": "X7B4fsa_qII",
@@ -97,11 +109,20 @@
   "channel": "Archivos del Imperio",
   "subs": 3090,
   "date": "2026-11-29",
-  "views": 340773,
+  "views": 363131,
   "outlier": 11.2,
   "title": "Todas las Razas de Warhammer 40K, de la Más Débil a la Más Fuerte",
   "variant": "razas Warhammer 40K de la más débil a la más fuerte",
-  "status": "pending"
+  "status": "pasa",
+  "competidores_es": 2,
+  "nota": "Solo Todo Estrategia (tier list facciones sobrevaloradas/infravaloradas, 28k vistas, titulo en ingles) y Escalon 41 (ranking marines/dioses, 54k/27k) tocan ranking de poder 40K; ninguno es 'razas de mas debil a mas fuerte'. Archivos del Imperium (otro canal) hace POV, no ranking. Video con 363k vistas (10d). RPM de video bajo (0.70, rango 0.10-4.81).",
+  "en": "Si: 'How Strong Is Every Warhammer 40k Faction, Really?' The Imperial Census 13k (2mo); Majorkill 'Most Powerful Faction' 136k; Auspex Tactics factions 262k; Da Professor monsters ranked 546k. Existe con exito en ingles pero no clon exacto de alto exito",
+  "rpm": 0.704,
+  "rpm_fuente": "video",
+  "monetizado": true,
+  "idioma_canal": "es",
+  "faceless": true,
+  "pais_top": "Switzerland"
  },
  {
   "videoId": "jYokzXtcQRM",
@@ -147,7 +168,9 @@
   "outlier": 6.3,
   "title": "El Robot Djedi Atravesó la Puerta de Piedra de Keops",
   "variant": "robot Djedi puerta de piedra Keops",
-  "status": "pending"
+  "status": "descartado",
+  "competidores_es": 5,
+  "nota": "Tema Djedi/puerta Keops saturado en ES (12m): Sealed Chambers (1.65M vistas, doblaje ES), Planeta Desconocido TV (90k), MindKnowledgePower (27k), Life On Zero (26k), Dibyanshu (939). Tambien el propio canal tiene 3 videos del tema y hay muchos en EN/DE. No se consultaron metricas de RPM/monetizacion por descarte."
  },
  {
   "videoId": "kFqUgHvqrmM",
@@ -159,7 +182,9 @@
   "outlier": 19.0,
   "title": "Cómo Realmente se Enamoran las Mujeres (nunca te lo explicaron así)",
   "variant": "cómo se enamoran las mujeres",
-  "status": "pending"
+  "status": "descartado",
+  "competidores_es": 9,
+  "nota": "Tema 'cómo se enamoran las mujeres' saturado en ES en 12 meses: Delirium (3 vídeos, hasta 83k), Psicovisión (4, uno 244k), Alicia Ridao, Guille Mentor de Amor, Eco de la Infancia, Amor en la Oscuridad (110k), Paoliita (620k), Atracción Sin Filtros, Sofía Sánchez Navarro. Títulos casi idénticos ('nadie te lo explicó así')."
  },
  {
   "videoId": "l1BuXnDUyTc",
@@ -191,7 +216,9 @@
   "outlier": 6.5,
   "title": "Un Nuevo y Aterrador Descubrimiento en la Selva Amazónica que No Debería Existir",
   "variant": "descubrimiento selva Amazonas que no debería existir",
-  "status": "pending"
+  "status": "descartado",
+  "competidores_es": 4,
+  "nota": "Al menos 4 canales ES distintos con el mismo tema (Amazonas/camara sellada/descubrimiento que no deberia existir) en 12 meses: GlobeGo Spain (tHkwi8TVbOM), Espacio Profundo (1r0x3Q5jUgw), Curiosidad Infinita (_0ETo2-Abn4), Misterios Aterradores (GfjRUn41vYU 50 descubrimientos aterradores Amazonas). Ademas Lugares Extraordinarios del Mundo (7d1l_sgATiE, 353k vistas) y varios de LiDAR Amazonas. Todos con pocas vistas salvo el ultimo."
  },
  {
   "videoId": "itUpIhdqznE",
@@ -199,11 +226,20 @@
   "channel": "Drakor",
   "subs": 6550,
   "date": "2026-12-01",
-  "views": 365000,
+  "views": 372937,
   "outlier": 16.0,
   "title": "Cómo Ganar la Fuerza Oculta de los Monjes Shaolin",
   "variant": "fuerza oculta monjes Shaolin",
-  "status": "pending"
+  "status": "pasa",
+  "competidores_es": 3,
+  "nota": "Competidores ES (12m): Fuerza y Forma (entrenamiento Shaolin de tendones, 377k, 1mo), shaolinDK (4.7k, 3w), Fit Origins (4 ejercicios Shaolin, 5.6k, 6mo). Borderline: Fuerza Oculta (posturas milenarias, 8.9k, tema afín no Shaolin) no contado. El propio canal ya hizo Parte 2 y otro vídeo de tendones (502k).",
+  "en": "si: PULSO FIT 'How Shaolin Monks Build Incredible Strength' 57k (6mo); Mono Culturista tendons 1.5M (1mo)",
+  "rpm": 1.04,
+  "rpm_fuente": "video",
+  "monetizado": true,
+  "idioma_canal": "spa",
+  "faceless": true,
+  "pais_top": ""
  },
  {
   "videoId": "-iWgbDzjk6Y",
@@ -215,6 +251,9 @@
   "outlier": 44.2,
   "title": "¿Por qué la ascendencia mexicana cambia de norte a sur?",
   "variant": "ascendencia genética mexicana norte sur",
-  "status": "pending"
+  "status": "descartado",
+  "competidores_es": 4,
+  "nota": "4 canales ES distintos con mismo tema norte/sur genetica mexicana en 12 meses: La Historia en tus Genes (6oNzh6T1UOA, 1.9K, 5d), EnigmaGlobal (Migq_1FBDHc, 1.7K, 2w), Cosas Del ADN (yjIzY3yZz2A, 625, 9mo), Mexico Atlas (P_sYbt8fTik, 13K, 6mo; mas cultural que genetico, caso limite). Version en ingles con exito: El Origen Humano 'Why There Are So Many White People in NORTHERN MEXICO' 269K views. Tema ademas muy saturado en general (ADN mexicano, muchos canales pequenos). No se consultaron RPM/monetizacion al descartar.",
+  "en": "si: 6nPI5PtTdy4 (El Origen Humano, 269,536 views, 2mo)"
  }
 ]
