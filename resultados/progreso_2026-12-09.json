@@ -1069,8 +1069,8 @@
   "isFaceless": true,
   "countryTop": "Spain",
   "competidores_es": 0,
-  "en": "Sin datos EN (no verificado)",
-  "nota": "Búsqueda 1 sin competidores ES; 2ª búsqueda no hecha: límite 100/100 de Nexlev alcanzado. Garnacho: reverificar",
+  "en": "no consultado",
+  "nota": "0 resultados en ES (12m) para extremo egoista futbol; sin competidores detectados",
   "score": 74.4,
   "en_ok": 0,
   "serie": 0,
@@ -1483,10 +1483,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Peru",
-  "score": 59.3,
+  "score": 53.3,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 458
+  "dinero": 458,
+  "competidores_es": 22,
+  "en": "no consultado",
+  "nota": "Torre de Babel: 22+ canales ES en 12m (30 de 210 vistos), casi todos religion pequenos: Horizonte Interior, MrBiblia, Misterios de Enoc, Texto Sentido"
  },
  {
   "videoId": "jJiVIPH_3uk",
@@ -1504,10 +1507,13 @@
   "rpm_fuente": "canal",
   "monetizado": false,
   "countryTop": "Spain",
-  "score": 53.2,
+  "score": 47.2,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 444
+  "dinero": 444,
+  "competidores_es": 16,
+  "en": "no consultado",
+  "nota": "Corona de Adviento: 16 canales ES en 12m: P. Jose de Jesus Aguilar, Caballeros de la Virgen, MI ROSARIO, padre Wilmer Velasco; tema estacional"
  },
  {
   "videoId": "HHUqRA_wgwo",
@@ -1549,10 +1555,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 56.3,
+  "score": 50.3,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 86
+  "dinero": 86,
+  "competidores_es": 17,
+  "en": "no consultado",
+  "nota": "Saturado: 17+ de 113 vídeos; CRUNCHTIME NBA, NBA En Español, Adrian Mercader, Mañanero Sports. Tema muy cubierto."
  },
  {
   "videoId": "rHE3APUmXzo",
@@ -1593,10 +1602,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "United States",
-  "score": 69.8,
+  "score": 83.8,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 1066
+  "dinero": 1066,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Query 'Camilla Carlos Louis realeza' devolvió 0 vídeos ES. Sin competidores detectados con este tema exacto."
  },
  {
   "videoId": "GeVZn8TCxT8",
@@ -1763,10 +1775,10 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "competidores_es": 0,
-  "en": "Sin datos EN relevantes; tema NBA actual en inglés muy saturado (Beyond NBA, LetsGoWarriors, ESPN)",
-  "nota": "0 en ES hallados (búsqueda en inglés; la ES falló por rate limit 100/100). No verificado a fondo.",
-  "score": 68.3,
+  "competidores_es": 12,
+  "en": "no consultado",
+  "nota": "Tema Lendeborg/Warriors saturado: NBA En Español, Adrian Mercader, Curioso del Deporte, Mañanero Sports y 8 más. Pág.2 sin ver (>=12).",
+  "score": 48.3,
   "en_ok": 0,
   "serie": 1,
   "dinero": 69
@@ -1936,10 +1948,13 @@
   "monetizado": true,
   "isFaceless": false,
   "countryTop": "Mexico",
-  "score": 51.2,
+  "score": 65.2,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 153
+  "dinero": 153,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "UFO esfera 2026: solo Realidad Ovni Oficial (esfera Buga, otro tema). Sin competidores del mismo tema."
  },
  {
   "videoId": "87v5-1WSrFI",
@@ -1958,10 +1973,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Colombia",
-  "score": 51.7,
+  "score": 65.7,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 80
+  "dinero": 80,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin otros canales ES con el tema Zlatan/Man United en 12 meses (solo FutMagicTV)."
  },
  {
   "videoId": "oTcHE-rc7RA",
@@ -2001,10 +2019,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 52.0,
+  "score": 60.0,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 124
+  "dinero": 124,
+  "competidores_es": 3,
+  "en": "no consultado",
+  "nota": "Tierras - Biblicas, Luz de Transformación, El otro lado de la Biblia (videos Jerusalén tras muerte de Jesús; vistas bajas)."
  },
  {
   "videoId": "UxA3X6SOC-s",
@@ -2023,10 +2044,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 50.0,
+  "score": 64.0,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 321
+  "dinero": 321,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Tipos de votantes socialistas: 0 resultados ES en 12m en la herramienta"
  },
  {
   "videoId": "ijIwG0iU8U0",
@@ -2067,10 +2091,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 58.0,
+  "score": 72.0,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 428
+  "dinero": 428,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Lidl alerta: 0 canales ES con el tema en 12m; solo el propio canal (outlier 16.7)"
  },
  {
   "videoId": "_j24pzGip4c",
@@ -2088,10 +2115,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 52.4,
+  "score": 46.4,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 54
+  "dinero": 54,
+  "competidores_es": 12,
+  "en": "no consultado",
+  "nota": "Tema Lendeborg/Warriors saturado: NBA En Español, Adrian Mercader, Curioso del Deporte, Mañanero Sports y 8 más. Pág.2 sin ver (>=12)."
  },
  {
   "videoId": "sd-jWBi23cY",
@@ -2109,10 +2139,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 52.4,
+  "score": 64.4,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 54
+  "dinero": 54,
+  "competidores_es": 1,
+  "en": "no consultado",
+  "nota": "Regreso de Curry: solo Dominican Report (Curry returns/Kerr/Lendeborg); NBA En Español cubre Curry+Lendeborg en partidos."
  },
  {
   "videoId": "Z7-m7NbPtRY",
@@ -2131,10 +2164,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 49.2,
+  "score": 43.2,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 165
+  "dinero": 165,
+  "competidores_es": 23,
+  "en": "no consultado",
+  "nota": "Real Madrid-PSV (1ª pág de 447, cota mínima): Látigo Serrano, Diario AS, SER Podcast, Mundo Fútbol. Tema de un solo partido, muy saturado."
  },
  {
   "videoId": "OroLSkrXkIY",
@@ -2153,10 +2189,13 @@
   "monetizado": false,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 39.4,
+  "score": 53.4,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 90
+  "dinero": 90,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin resultados en ES para cabra/águila/cría en 12 meses (≥3min)."
  },
  {
   "videoId": "itUpIhdqznE",
@@ -2224,10 +2263,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 51.7,
+  "score": 57.7,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 81
+  "dinero": 81,
+  "competidores_es": 4,
+  "en": "no consultado",
+  "nota": "Fútbol Esencia, @Replay, SpiderCule, El After de Post United. Tema Ilaix Moriba cubierto por pocos."
  },
  {
   "videoId": "A7A3Kl4615Y",
@@ -2246,10 +2288,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "United States",
-  "score": 62.5,
+  "score": 76.5,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 2590
+  "dinero": 2590,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Query 'farero faro tormenta' devolvió 0 vídeos ES (12m, >3min). Sin competidores detectados; query única."
  },
  {
   "videoId": "2koMVMcYHqM",
@@ -2268,10 +2313,13 @@
   "monetizado": true,
   "isFaceless": false,
   "countryTop": "Spain",
-  "score": 63.3,
+  "score": 57.3,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 375
+  "dinero": 375,
+  "competidores_es": 27,
+  "en": "no consultado",
+  "nota": "112 vídeos en 'esposa CEO millonario'; 27 canales distintos en 30 primeros (≥27). Ej: Románticas Express, ALMA DE NOVELA, Mujerón TV, Vuelo Drama"
  },
  {
   "videoId": "DMWMY_jA4pg",
@@ -2290,10 +2338,13 @@
   "monetizado": false,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 44.0,
+  "score": 58.0,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 107
+  "dinero": 107,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin resultados ES en 12m para oscurecer canas raíces; posible falta de cobertura de la tool, no prueba de ausencia."
  },
  {
   "videoId": "jAxPCO8F_24",
@@ -2357,10 +2408,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "United States",
-  "score": 65.6,
+  "score": 77.6,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 614
+  "dinero": 614,
+  "competidores_es": 1,
+  "en": "no consultado",
+  "nota": "Competidor: Palacio Real Hoy (mismo tema esmeraldas Qatar/Catherine, 345 vistas). Resto sin resultados."
  },
  {
   "videoId": "UQlnCwgYMQ4",
@@ -2379,10 +2433,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 51.3,
+  "score": 65.3,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 897
+  "dinero": 897,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "0 resultados en ES (12m) para aguilas ranking poder; sin competidores detectados"
  },
  {
   "videoId": "qQrUS56lU3o",
@@ -2423,10 +2480,13 @@
   "monetizado": true,
   "isFaceless": false,
   "countryTop": "Spain",
-  "score": 62.9,
+  "score": 76.9,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 350
+  "dinero": 350,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Query 'heredero paciente esposa' solo devolvió el propio canal (Promesa de Beso). Tema de dramas CEO cercano muy saturado (ver 2koMVMcYHqM)."
  },
  {
   "videoId": "NkBaLo8LOb8",
@@ -2445,10 +2505,13 @@
   "monetizado": false,
   "isFaceless": true,
   "countryTop": "Mexico",
-  "score": 37.8,
+  "score": 41.8,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 67
+  "dinero": 67,
+  "competidores_es": 5,
+  "en": "no consultado",
+  "nota": "Aguinaldo ISSSTE: Pensión al Día MX, Calaverita Financiera, Círculo Noticias Reales, Vive USA, Clínicas IMSS."
  },
  {
   "videoId": "MZRaqNQ0xf8",
@@ -2466,10 +2529,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 56.4,
+  "score": 70.4,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 528
+  "dinero": 528,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Solo el propio canal; 0 competidores con AVATR 12 vs BMW en ES en 12m"
  },
  {
   "videoId": "FMaRqkVR7_g",
@@ -2488,10 +2554,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 45.0,
+  "score": 53.0,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 98
+  "dinero": 98,
+  "competidores_es": 3,
+  "en": "no consultado",
+  "nota": "Quiz 'nombra país A-Z': KOA Quiz, QuizMix, Dosis de Cultura (banderas). Pocos y casi sin views."
  },
  {
   "videoId": "jCBDBN_MMko",
@@ -2509,10 +2578,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 51.2,
+  "score": 65.2,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 83
+  "dinero": 83,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin resultados ES sobre Mundial de Clubes 2029 FIFA en 12 meses (≥3min)."
  },
  {
   "videoId": "7tTEbPoiOoQ",
@@ -2553,10 +2625,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Colombia",
-  "score": 52.7,
+  "score": 66.7,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 838
+  "dinero": 838,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "0 resultados en ES (12m) para gente que arregla todo/escuela; sin competidores"
  },
  {
   "videoId": "bI0CtV4liOs",
@@ -2574,10 +2649,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 50.9,
+  "score": 64.9,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 76
+  "dinero": 76,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin otros canales ES con el tema finales únicas Conmebol en 12 meses (solo EnJuegoFM)."
  },
  {
   "videoId": "QDnkOaK5eRY",
@@ -2595,10 +2673,13 @@
   "rpm_fuente": "canal",
   "monetizado": false,
   "isFaceless": true,
-  "score": 39.1,
+  "score": 53.1,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 136
+  "dinero": 136,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin resultados ES en 12m para tragedia Gardel avion (query 'tragedia Gardel avión'); competencia aparente nula, posible falta de cobertura de la tool."
  },
  {
   "videoId": "CaIj_DtpsQo",
@@ -2613,10 +2694,13 @@
   "lang_hint": "es",
   "status": "pending",
   "monetizado": false,
-  "score": 36.6,
+  "score": 50.6,
   "en_ok": 0,
   "serie": 0,
-  "dinero": null
+  "dinero": null,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Tema: programa TV japonés (Shabekuri 007, Kitano). 0 resultados ES en 12 meses; título japonés, canal ajeno al tema."
  },
  {
   "videoId": "k3uQ1TrfR6Y",
@@ -2664,10 +2748,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Colombia",
-  "score": 55.3,
+  "score": 61.3,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 396
+  "dinero": 396,
+  "competidores_es": 4,
+  "en": "no consultado",
+  "nota": "Mariategui: 4 canales ES: Pablo Borda (128k subs, 39k vistas), Ricardo Quispe, Daniel Pena, Archivo JCM"
  },
  {
   "videoId": "08SVMSS5vM4",
@@ -2686,10 +2773,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Colombia",
-  "score": 46.5,
+  "score": 56.5,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 115
+  "dinero": 115,
+  "competidores_es": 2,
+  "en": "no consultado",
+  "nota": "Orgullosamente Tercos Podcast (144k), Rodrigo Rea (373 vistas). Bora Milutinovic en ES, poca competencia."
  },
  {
   "videoId": "Nl66Jx2lwI4",
@@ -2707,10 +2797,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 50.9,
+  "score": 44.9,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 42
+  "dinero": 42,
+  "competidores_es": 15,
+  "en": "no consultado",
+  "nota": "Lakers/Doncic: 71 vids, 30 vistos; 15 canales ajenos (Losilla, ESPN Deportes, Adrian Mercader, Bang4Three). Mínimo, pág1."
  },
  {
   "videoId": "vHLce_alx94",
@@ -2729,10 +2822,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Bolivia",
-  "score": 55.2,
+  "score": 67.2,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 121
+  "dinero": 121,
+  "competidores_es": 1,
+  "en": "no consultado",
+  "nota": "Fox Noticias (Jensen Huang ante el Congreso, 8.4k vistas). Tema muy puntual y de actualidad."
  },
  {
   "videoId": "0-lP8JApwiY",
@@ -2751,10 +2847,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 49.6,
+  "score": 61.6,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 19
+  "dinero": 19,
+  "competidores_es": 1,
+  "en": "no consultado",
+  "nota": "Agentes IA/LangChain: solo Daniel Santos (tutorial ReAct). Resto de resultados es el propio canal."
  },
  {
   "videoId": "Duvy6xS8R0k",
@@ -2773,10 +2872,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 49.6,
+  "score": 63.6,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 19
+  "dinero": 19,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Manfred Tech Career Report/mercado tech España: ningún otro canal con el tema en 12 meses."
  },
  {
   "videoId": "dlHKRfA_7Bw",
@@ -2795,10 +2897,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Mexico",
-  "score": 54.2,
+  "score": 48.2,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 191
+  "dinero": 191,
+  "competidores_es": 13,
+  "en": "no consultado",
+  "nota": "Fortuner 2027 (1ª pág de 52, cota mínima): MS Car Reviews, Ultra Auto Vision, Moto Bestia, Motor Top; saturado, muchos canales pequeños."
  },
  {
   "videoId": "8NVkJ4zNfME",
@@ -2845,10 +2950,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 50.6,
+  "score": 62.6,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 40
+  "dinero": 40,
+  "competidores_es": 1,
+  "en": "no consultado",
+  "nota": "Warriors/A.Davis/Curry: solo The Airball (rumor traspaso, jul). Tema muy específico, casi sin competencia."
  },
  {
   "videoId": "l1BuXnDUyTc",
@@ -2896,10 +3004,13 @@
   "monetizado": false,
   "isFaceless": true,
   "countryTop": "Mexico",
-  "score": 43.9,
+  "score": 47.9,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 233
+  "dinero": 233,
+  "competidores_es": 5,
+  "en": "no consultado",
+  "nota": "Cine de Oro mexicano divas: Entre Risas y Cenizas, Universo de Fama, Secretos de la Época de Oro, Crono Venezuela (+1). Casi todos con pocas vistas."
  },
  {
   "videoId": "_kMD0jlG1pY",
@@ -2918,10 +3029,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 53.3,
+  "score": 51.3,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 112
+  "dinero": 112,
+  "competidores_es": 8,
+  "en": "no consultado",
+  "nota": "Mín. 8 (muestra 30 de 168): Roberto Vaquero, El Punto Blanco, Politica En Primera Linea, LupagoCLIPS; política España saturada."
  },
  {
   "videoId": "tgNSjOqTvhQ",
@@ -2940,10 +3054,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Israel",
-  "score": 51.5,
+  "score": 65.5,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 365
+  "dinero": 365,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Arnold dieta tras cirugias corazon: 0 resultados ES en 12m en la herramienta"
  },
  {
   "videoId": "0d1hgvTtowU",
@@ -2961,10 +3078,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 60.4,
+  "score": 74.4,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 1211
+  "dinero": 1211,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Query 'errores financieros clase media' devolvió 0 vídeos ES (12m, >3min). Sin competidores detectados; query única, posible subcobertura."
  },
  {
   "videoId": "F_XMWoRhzuE",
@@ -2983,10 +3103,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Mexico",
-  "score": 55.1,
+  "score": 63.1,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 713
+  "dinero": 713,
+  "competidores_es": 3,
+  "en": "no consultado",
+  "nota": "Competidores: FAMIX, DOSIER VIP, Historias Tras el Telon (todos sobre Dona Lucha)"
  },
  {
   "videoId": "-mMBmy5I8P8",
@@ -3004,10 +3127,13 @@
   "rpm_fuente": "canal",
   "monetizado": false,
   "countryTop": "Spain",
-  "score": 46.7,
+  "score": 40.7,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 181
+  "dinero": 181,
+  "competidores_es": 18,
+  "en": "no consultado",
+  "nota": "Oración antes de dormir (1ª pág de 901, cota mínima): Mujer del Proverbios 31, Palabra hermosa, ORACIONES CON DIOS, Tu Milagro Hoy Mismo. Muy saturado"
  },
  {
   "videoId": "0gih0TTgRFw",
@@ -3025,10 +3151,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 50.2,
+  "score": 44.2,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 36
+  "dinero": 36,
+  "competidores_es": 11,
+  "en": "no consultado",
+  "nota": "Yaxel Lendeborg/Warriors: 11 canales ajenos (NBA En Español, Adrian Mercader, Curioso del Deporte, Mañanero Sports). Kerr solo propio."
  },
  {
   "videoId": "UT0jGXZy1GY",
@@ -3046,10 +3175,13 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 50.2,
+  "score": 44.2,
   "en_ok": 0,
   "serie": 1,
-  "dinero": 36
+  "dinero": 36,
+  "competidores_es": 11,
+  "en": "no consultado",
+  "nota": "Yaxel Lendeborg/Warriors: 11 canales ajenos (NBA En Español, Adrian Mercader, Curioso del Deporte, Mañanero Sports)."
  },
  {
   "videoId": "3KgFqG8V7pc",
@@ -3068,10 +3200,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 48.6,
+  "score": 60.6,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 92
+  "dinero": 92,
+  "competidores_es": 1,
+  "en": "no consultado",
+  "nota": "Solo J4DE.Y (escena inicial Doomsday, 1.6K views). Tema rumores Avengers poco cubierto en ES con esa query."
  },
  {
   "videoId": "LieQRHmgBW8",
@@ -3090,10 +3225,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Mexico",
-  "score": 50.3,
+  "score": 64.3,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 295
+  "dinero": 295,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Query plurinominales Morena PAN: solo el propio vídeo. Sin competidores del mismo tema en 12m."
  },
  {
   "videoId": "Rx01vIQDG_Q",
@@ -3111,9 +3249,12 @@
   "rpm_fuente": "canal",
   "monetizado": true,
   "isFaceless": true,
-  "score": 54.2,
+  "score": 68.2,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 594
+  "dinero": 594,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Solo el propio canal; 0 competidores con tema Schopenhauer/pocos amigos en 12m"
  }
 ]
