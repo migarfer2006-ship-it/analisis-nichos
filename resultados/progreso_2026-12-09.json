@@ -63,7 +63,9 @@
   "outlier": 10.5,
   "title": "167 años sin respuesta: así cayó la Hipótesis de Riemann",
   "variant": "Hipótesis de Riemann resuelta",
-  "status": "pending"
+  "status": "descartado",
+  "competidores_es": 7,
+  "nota": "Date un Vlog, Math Rocks, Matemagia, Hecho de Bits, Conciencia Artificial, UNPOCODECiencia, Adrian Solberg: tema de actualidad saturado"
  },
  {
   "videoId": "ppnDtNJbyLQ",
@@ -111,7 +113,15 @@
   "outlier": 7.5,
   "title": "Langostino Congelado de Mercadona, Lidl, Alcampo, Dia y Carrefour del PEOR al MEJOR",
   "variant": "langostino congelado supermercados ranking",
-  "status": "pending"
+  "status": "pasa",
+  "competidores_es": 1,
+  "nota": "Solo La Cesta al Detalle (88 vistas) hace langostino; el formato 'peor al mejor' sí está clonado (El Inspector de Precios, Verdad Alimentaria, Compra Real, Efecto Carrito). Tema estacional (Navidad)",
+  "en": "no encontrado",
+  "rpm": 1.99,
+  "monetizado": false,
+  "idioma_canal": "spa",
+  "faceless": true,
+  "pais_top": "Spain"
  },
  {
   "videoId": "LjBPj30Y7NM",
@@ -123,7 +133,9 @@
   "outlier": 5.5,
   "title": "Así Vivíamos la Navidad en la España de los 80: Del Belén a los Reyes",
   "variant": "Navidad en España años 80",
-  "status": "pending"
+  "status": "descartado",
+  "competidores_es": 6,
+  "nota": "≥6 vídeos distintos 'Navidad en España años 70/80' en los últimos días (canales no identificables en el buscador; inferido por títulos)"
  },
  {
   "videoId": "NmlPsjUR2A8",
@@ -159,7 +171,15 @@
   "outlier": 11.9,
   "title": "¿Cuánto MEDÍAN Realmente Las DIVAS Del CINE De ORO MEXICANO?",
   "variant": "estatura divas cine de oro mexicano",
-  "status": "pending"
+  "status": "pasa",
+  "competidores_es": 2,
+  "nota": "Biografías y Anécdotas (510k, 2 meses), Universo de Fama (galanes); el propio canal ya hizo 4 partes",
+  "en": "no encontrado",
+  "rpm": 1.81,
+  "monetizado": false,
+  "idioma_canal": "spa",
+  "faceless": true,
+  "pais_top": "Mexico"
  },
  {
   "videoId": "FTXZxdY5X_k",
