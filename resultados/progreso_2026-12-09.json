@@ -1998,10 +1998,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Mexico",
-  "score": 55.2,
+  "score": 69.2,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 1262
+  "dinero": 1262,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin otros canales ES con este tema (solo el propio vídeo)"
  },
  {
   "videoId": "T192z2LwqQQ",
@@ -2069,10 +2072,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 57.8,
+  "score": 71.8,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 2247
+  "dinero": 2247,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin vídeos ES sobre barba tras los 50 en 12 meses (query barba después de los 50)"
  },
  {
   "videoId": "J94FjUh3GwI",
@@ -2242,10 +2248,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Spain",
-  "score": 57.0,
+  "score": 69.0,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 1114
+  "dinero": 1114,
+  "competidores_es": 1,
+  "en": "no consultado",
+  "nota": "Fama en Penumbra (mismo título, 320k vistas, 12 nov); el título parece copiado entre ambos"
  },
  {
   "videoId": "al9t1sxFExs",
@@ -2363,10 +2372,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "United States",
-  "score": 51.7,
+  "score": 65.7,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 1041
+  "dinero": 1041,
+  "competidores_es": 0,
+  "en": "no consultado",
+  "nota": "Sin vídeos ES sobre paprika/pimentón >3min en 12 meses en la base"
  },
  {
   "videoId": "hwvpRvatDf4",
@@ -2458,10 +2470,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Venezuela",
-  "score": 54.8,
+  "score": 56.8,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 3438
+  "dinero": 3438,
+  "competidores_es": 6,
+  "en": "no consultado",
+  "nota": "6 canales ES mismo tema: Biotopía, Secretos de la Longevidad, Salud al Descubierto, Mini Dramas de la Vida; vistas bajas (<6k)"
  },
  {
   "videoId": "IsQS0MUZFRw",
@@ -2603,10 +2618,13 @@
   "monetizado": true,
   "isFaceless": true,
   "countryTop": "Brazil",
-  "score": 55.7,
+  "score": 59.7,
   "en_ok": 0,
   "serie": 0,
-  "dinero": 2108
+  "dinero": 2108,
+  "competidores_es": 5,
+  "en": "no consultado",
+  "nota": "Ángulo misterio/doc: Archivo imposible, ERIVEGA, Dan Rodríguez, Victor Camacho; además ~15 vlogs de viaje sobre el lugar"
  },
  {
   "videoId": "B0g3IuiDLzk",
