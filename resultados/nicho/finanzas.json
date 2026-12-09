@@ -1,0 +1,80 @@
+{
+ "top10": [
+  {
+   "titulo": "Las 10 Mayores BURRADAS Financieras Que la Clase Media Comete y un TACAÑO Inteligente JAMÁS",
+   "vistas": 322000,
+   "duracion_min": 38.15,
+   "fecha": "2026-11-26",
+   "id": "0d1hgvTtowU"
+  },
+  {
+   "titulo": "10 Negocios Ocultos que Facturan Alto y Nadie Ve",
+   "vistas": 147000,
+   "duracion_min": 29.42,
+   "fecha": "2026-09-09",
+   "id": "thZ2BuR5FIg"
+  },
+  {
+   "titulo": "Te Van a Llamar TACAÑO: 12 Hábitos Que Te Hacen Ahorrar Mucho Más Dinero",
+   "vistas": 102000,
+   "duracion_min": 26.4,
+   "fecha": "2026-11-18",
+   "id": "6W6sjxYwN0U"
+  },
+  {
+   "titulo": "25 Hábitos que Te Hacen Parecer POBRE — Pero en Silencio Te Hacen RICO",
+   "vistas": 97000,
+   "duracion_min": 28.83,
+   "fecha": "2026-11-11",
+   "id": "l4nKtJrxyTE"
+  },
+  {
+   "titulo": "Parece Cosa de Pobre — 11 Hábitos de Quienes Tienen Dinero Ahorrado y Nadie Lo Sospecha",
+   "vistas": 90000,
+   "duracion_min": 28.62,
+   "fecha": "2026-11-25",
+   "id": "iQqV9MGd4a8"
+  },
+  {
+   "titulo": "ENGÁÑATE A TI MISMO PARA AHORRAR MÁS | CÓMO MANEJAR BIEN EL DINERO.",
+   "vistas": 64000,
+   "duracion_min": 24.03,
+   "fecha": "2026-09-09",
+   "id": "8CHVtqHFcgc"
+  },
+  {
+   "titulo": "11 hábitos frugales para ahorrar MUCHO dinero (y seguir disfrutando la vida)",
+   "vistas": 27000,
+   "duracion_min": 27.0,
+   "fecha": "2026-10-09",
+   "id": "HDTyeM5hn38"
+  },
+  {
+   "titulo": "LA MENTALIDAD DE LAS PERSONAS QUE SIEMPRE LOGRAN AHORRAR MUCHO DINERO",
+   "vistas": 24000,
+   "duracion_min": 23.45,
+   "fecha": "2026-10-09",
+   "id": "OhlRZeS_tcc"
+  },
+  {
+   "titulo": "10 RAZONES PARA GASTAR MENOS DE LO QUE GANAS",
+   "vistas": 17000,
+   "duracion_min": 24.73,
+   "fecha": "2026-10-09",
+   "id": "oFRLXMAK7lo"
+  },
+  {
+   "titulo": "Las 9 Mayores BURRADAS Que la Clase Media Comete en Navidad y un TACAÑO Inteligente JAMÁS Hace",
+   "vistas": 15000,
+   "duracion_min": 29.6,
+   "fecha": "2026-12-04",
+   "id": "uZVaBaieuCU"
+  }
+ ],
+ "estructura": "Los 3 siguen el mismo molde: historia-escena con dos personajes animados fijos (mentor canoso con gafas y corbata + 'alumno' que cambia por vídeo), narrada en 2ª/3ª persona, lista de N ítems. 0d1hgvTtowU (38 min): hook de contraste estacional diciembre/enero, 10 'burradas' en orden 1-10 (aprox. cada 3-4 min), cierre con resumen + pregunta + CTA comentar/suscribirse y frase de cierre. thZ2BuR5FIg (29 min): arranca con micro-relato de José en un semáforo a las 6:20, anuncia ~3:00 'del número 10 al uno' (cuenta atrás), ítems de ~2 min (negocios de barrio: gas, pescado, carne, pienso, hidráulica, eléctrica), cierre narrativo que retoma al protagonista + pregunta al espectador. 6W6sjxYwN0U (26 min): arranca con escena de Carlos en una cena + pregunta '¿está bien o mal?', 12 hábitos como viñetas/escenas, overlay animado Like/Subscribe a ~1:00, cierre narrativo moraleja 'deja que te llamen tacaño'. Ítems largos (2-3,5 min c/u); música de fondo constante; transcripción ES.",
+ "hooks": "Primeros 15 s: (1) contraste temporal emocional ('Diciembre te sientes rico, enero descubres cuánto costó') + enumeración de gastos; (2) escena concreta con hora y lugar (6:20, semáforo, 11 años) = apertura de relato cinematográfico; (3) pregunta de juicio a la audiencia sobre una escena ('Dime qué opinas, si está bien o mal. Carlos no bebe alcohol...'). Tipos: tesis provocadora/contraste y storytelling in medias res, no dato duro ni promesa explícita. Ritmo: ~140-150 palabras/min, narrador único, música; imagen nueva cada pocos segundos (estilo cartoon/semi-realista IA, mismos 2 personajes).",
+ "miniaturas": "Ilustración IA estilo cómic/cartoon sobre fondo muy saturado. Título grande 2-4 líneas, tipografía gruesa con contorno negro: amarillo para número ('10') y rojo/amarillo para palabra clave (BURRADAS, TACAÑO, NADIE VE). Personaje mentor canoso, gafas, camisa blanca/azul y corbata azul, expresión exagerada (mano a la frente, brazos tras la cabeza), ocupa 40-50% del cuadro. Elementos simbólicos: burro asustado + cruces rojas sobre coche/TV/iPhone/bolsa (0d1h); pensamiento con iconos y checks verdes + fajos de billetes y bombonas (thZ2); botella de agua exprimida y vaso con limón (6W6s). Fondo blanco o escena temática; marcas de exclamación y rayas decorativas; sin foto real. Los frames de vídeo muestran el mismo estilo cartoon/2.5D con 2 personajes recurrentes en escenarios IA.",
+ "duracion_media_min": 28.0,
+ "patrones_titulo": "Número 9-25 al inicio ('Las 10 Mayores...', '25 Hábitos...', '12 Hábitos', '11 Hábitos'); mayúsculas en palabra clave (BURRADAS, TACAÑO, POBRE, RICO); contraste/paradoja 'parece pobre pero es rico', 'te llamarán tacaño pero ahorras más'; 'Y nadie lo ve/sospecha'; 'clase media' vs 'inteligente/ricos'; títulos largos 60-95 caracteres. El título con 'TACAÑO Inteligente JAMÁS' reaparece en 3 vídeos (best seller y derivados: el de Navidad solo 15K en 5 días, el de 'no conviene ahorrar' 12K). Nota: el 1º se repite como remake del vídeo mayo 2026 (295K 'Las 10 mayores burradas...').",
+ "notas": "Vistas de youtube_channel_videos (sort popular, 30 videos, fechas con precisión mensual aprox.; thZ2 y 8CHV en el borde 2026-09-09). Collages en URLs S3 caducan 24h. Primer extract_frames de 0d1h falló por timeout y se reintentó con éxito; get_video_frames_status dio un timeout y se reintentó. Mirados 3 collages y 3 miniaturas; transcripciones leídas por muestreo (hook, marcadores de ítem, cierre), no íntegras."
+}

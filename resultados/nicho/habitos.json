@@ -1,0 +1,104 @@
+{
+ "top10": [
+  {
+   "titulo": "After 50: 7 Habits That Keep You YOUNG | Stoicism",
+   "vistas": 383000,
+   "duracion_min": 13.72,
+   "fecha": "2026-11-09",
+   "id": "KZKF0ihqit4"
+  },
+  {
+   "titulo": "After 50: 7 Things You MUST DO Every Day to Have More ENERGY",
+   "vistas": 357000,
+   "duracion_min": 24.47,
+   "fecha": "2026-11-26",
+   "id": "qk75gu_lYfk"
+  },
+  {
+   "titulo": "After 50: 7 Things You Must STOP Spending Money On | Stoicism",
+   "vistas": 276000,
+   "duracion_min": 23.08,
+   "fecha": "2026-11-25",
+   "id": "lxejc8ohJ9E"
+  },
+  {
+   "titulo": "After 50: 7 Reasons to RETIRE as Soon as You Can | Stoicism",
+   "vistas": 227000,
+   "duracion_min": 13.75,
+   "fecha": "2026-11-18",
+   "id": "XsvLkDKRlS0"
+  },
+  {
+   "titulo": "After 50: 7 Things You SHOULD Spend Money On | Stoicism",
+   "vistas": 133000,
+   "duracion_min": 25.68,
+   "fecha": "2026-11-25",
+   "id": "BcKT9AXWma4"
+  },
+  {
+   "titulo": "AFTER 50: 7 things you must LET GO of to be HAPPY again.",
+   "vistas": 51000,
+   "duracion_min": 13.72,
+   "fecha": "2026-11-09",
+   "id": "L0LaC6cVfwA"
+  },
+  {
+   "titulo": "After 50: 5 Habits That Restore Your CALM | Stoicism",
+   "vistas": 29000,
+   "duracion_min": 11.22,
+   "fecha": "2026-11-09",
+   "id": "91_lHAvG6lA"
+  },
+  {
+   "titulo": "After 50: 7 Things You Should NEVER Put Off Until Retirement",
+   "vistas": 14000,
+   "duracion_min": 22.25,
+   "fecha": "2026-12-03",
+   "id": "FEyTuTi5qlI"
+  },
+  {
+   "titulo": "After 50: 5 Reasons You Struggle to ENJOY What You've Earned | Stoicism",
+   "vistas": 9900,
+   "duracion_min": 24.45,
+   "fecha": "2026-11-30",
+   "id": "NwsoctPXlyw"
+  },
+  {
+   "titulo": "After 50: 6 Habits That PREVENT You From Enjoying Your RETIREMENT",
+   "vistas": 4500,
+   "duracion_min": 13.25,
+   "fecha": "2026-11-18",
+   "id": "SNMDGySE2hU"
+  }
+ ],
+ "estructura": {
+  "formato": "Listicle 'After 50: N cosas/hábitos' con N=7 (8 de 10 con 5-7 ítems). Dos duraciones: ~13 min (video 1, ~816 s) y ~23-25 min (videos 2 y 3, 23.0 y 24.4 min). Fecha: publishDate de la API parece redondeada (muchos 'día 9').",
+  "secciones": "Hook (~20-30 s) -> promesa 'siete...' -> ítems numerados dichos en voz ('One, ... Two, ...') cada uno con: tesis, escena imaginada ('Imagine two 55-year-old people'), cita estoica (Marcus Aurelius, Epictetus, Seneca) y consejo práctico -> puente al siguiente ítem con gancho ('there is another form of pressure...') -> recapitulación que cierra el bucle del hook (los dos de 55 años) -> CTA.",
+  "cierre_cta": "Frase de cierre emotiva + CTA de comentarios (qué ítem os toca / qué tema analizar / contar historia personal, 'seleccionaremos las más inspiradoras') + suscripción (video 1) + muletilla de marca fija: 'if it made you uncomfortable, it's working'. Sin CTA al principio ni mid-roll hablado.",
+  "ritmo_palabras": "Video 2: 3773 palabras/24.4 min = 155 ppm; video 3: 3369/23.0 = 147 ppm (medido). Video 1 (13.6 min): no contado, ~150 ppm estimado por timestamps (no medido).",
+  "n_items": "7 en los 3 vídeos",
+  "nota_metodo": "Transcripciones de videos 2 y 3 procesadas con python3 -I; la del video 1 se leyó inline."
+ },
+ "hooks": {
+  "video1": "Contraste/curiosidad: 'Hay gente que a los 60 parece de 45 y otros que a los 50 han envejecido 20 años... la diferencia no es genética ni dinero sino siete actitudes' + teaser del último ítem (open loop). Tono suave, ~28 s hasta el primer ítem.",
+  "video2": "Dolor + amenaza: 'Llegar a 50 y despertar cansado a las 7... no es genética, es el precio de vivir sin una disciplina; si sigues con la batería en rojo los próximos 10 años te arrollarán. Hoy aprenderás los siete...'.",
+  "video3": "Coste/pérdida + promesa: 'Gastar a los 25 cuesta horas de trabajo; gastarlo después de los 50 para impresionar a quien no te importa cuesta tus últimos años de libertad. Hoy descubrirás las siete cosas...y la medicina estoica'.",
+  "patron": "Los 3 abren con afirmación contraintuitiva sobre los 50+, culpan a hábitos (no genética/mala suerte), prometen exactamente 'siete' en los primeros ~15-20 s. Uso de 'tú' y miedo/pérdida; cero saludo ni intro de canal."
+ },
+ "miniaturas": {
+  "estilo": "Ilustración tipo cómic/lápiz cálida, ilustrada con IA, personaje repetido; composición dividida en dos mitades: izquierda hombre mayor oscuro, cansado/agobiado (mano en cabeza, taza, libros o recibos/cartera/reloj), derecha mismo personaje joven-sonriente en luz dorada/ámbar (taza, paseo, ventana). Contraste antes/después.",
+  "colores": "Marrones/ámbar/dorados cálidos de fondo; lado triste desaturado oscuro; texto crema/blanco sobre barras negras con acentos rojo vivo.",
+  "texto": "Dos líneas en mayúsculas grueso sans condensada: caja roja arriba 'A LOS 50,' + barra negra con frase corta y UNA palabra en rojo (LA DIFERENCIA / ESTO / ESTO): 'AQUÍ SE NOTA LA DIFERENCIA', 'HAZ ESTO CADA DÍA', 'DEJA DE PAGAR ESTO'. 3-5 palabras, sin número 7 en la miniatura.",
+  "observacion": "Las miniaturas están en ESPAÑOL aunque los títulos y audio son en inglés (posible miniatura localizada/test; no verificado). Miniaturas vistas directamente (hq720). Frames del vídeo: animación 2D ilustrada estilo libro infantil/Ghibli-lite con crossfades, logo 'HC' arriba-izquierda, personaje protagonista repetido, sin voz en pantalla (faceless)."
+ },
+ "duracion_media_min": 18.6,
+ "patrones_titulo": [
+  "Prefijo fijo 'After 50:' (a veces AFTER 50 en mayúsculas)",
+  "Número impar en el título: 7 (6 de 10), 5 (2), 6 (1)",
+  "'7 Things You MUST/SHOULD/Must STOP...' verbos imperativos y pares opuestos (STOP vs SHOULD Spend Money On)",
+  "Una palabra en MAYÚSCULAS para énfasis (YOUNG, ENERGY, RETIRE, CALM, ENJOY)",
+  "Sufijo '| Stoicism' en ~6/10 (los 2 de mayor duración con título más imperativo lo omiten)",
+  "Temas: salud/energía, dinero, jubilación, soltar el pasado, calma; audiencia 50+"
+ ],
+ "nota": "Top10 de youtube_channel_videos sort=popular (30 vídeos), filtrado >=2026-09-09; sin fallos de tool. Todos son largos (>10 min)."
+}

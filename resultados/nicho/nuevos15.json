@@ -1,0 +1,205 @@
+[
+ {
+  "titulo": "Las 10 estafas a jubilados que más dinero les quitan (y cómo evitarlas)",
+  "query": "estafas jubilados",
+  "competidores_es": 1,
+  "competidores": [
+   "noticias argentinas ANSES"
+  ],
+  "vistas_max": 1800,
+  "nota": "Solo 1 canal on-topic (4 resultados, resto ruido). Cepanín 12000 es política."
+ },
+ {
+  "titulo": "7 errores al heredar una casa que cuestan miles de euros a tu familia",
+  "query": "heredar casa",
+  "competidores_es": 4,
+  "competidores": [
+   "Tec Finanzas",
+   "Roberto F Gallegos",
+   "Grupo Defensa",
+   "Derechos y Patrimonio"
+  ],
+  "vistas_max": 1900,
+  "nota": "507 resultados pero casi todo ficción/drama; solo se vieron 15, informativo mínimo. Vistas bajas."
+ },
+ {
+  "titulo": "10 cosas que dejé de comprar después de los 50 y no echo de menos",
+  "query": "dejé de comprar",
+  "competidores_es": 7,
+  "competidores": [
+   "Dayi Ximelis",
+   "Crecimiento Financiero",
+   "Yes de la Torre",
+   "Sra. Economy",
+   "Finanzas en Corto",
+   "Decorcasa",
+   "Dinero Inteligente Después de los 60"
+  ],
+  "vistas_max": 8700,
+  "nota": "Formato muy poblado; con 50+: Sra. Economy 4100 y Dinero Inteligente 186. Total 208 (solo 15 vistos)."
+ },
+ {
+  "titulo": "Cómo viajar barato después de los 60: 9 trucos que casi nadie usa",
+  "query": "viajar barato",
+  "competidores_es": 12,
+  "competidores": [
+   "Jae Santi",
+   "Los Viajes de Jennifer",
+   "Linaestadeviaje",
+   "Disfrutones Viajeros",
+   "Rutas De Laura",
+   "Lumbert Vlogs",
+   "viajera independiente",
+   "Cruzzitho SV",
+   "THE NOMADA",
+   "Con Lu Digital",
+   "Víctor de Viaje Osos",
+   "Frank Miguel Rondon"
+  ],
+  "vistas_max": 5000,
+  "nota": "Excluido AURA Stream (18000, tertulia). Ninguno orientado a mayores de 60; nicho senior libre pero tema genérico saturado."
+ },
+ {
+  "titulo": "Minimalismo después de los 60: 8 cosas que ya no necesitas en casa",
+  "query": "minimalismo después",
+  "competidores_es": 1,
+  "competidores": [
+   "Ama Tu Vida, Renueva Tu Hogar"
+  ],
+  "vistas_max": 19000,
+  "nota": "Solo 2 resultados; el otro (Mundo Minimalista, 712) no es 50+. Vídeo 50+ con 19000 vistas."
+ },
+ {
+  "titulo": "Pensión de jubilación: 7 errores que te hacen cobrar menos",
+  "query": "pensión errores",
+  "competidores_es": 12,
+  "competidores": [
+   "Pensión al Día MX",
+   "Pensiones con Jose",
+   "Clínicas IMSS",
+   "Apoyos Seguros",
+   "Finanzas en Miniatura",
+   "El Cofre De La Abuelita",
+   "Cesar Guvaldi",
+   "Sin Letra Chica",
+   "Pensiones con Carmen",
+   "Dinero en Simple",
+   "El Estratega Vital",
+   "Ramsés Pensiones y Seguros"
+  ],
+  "vistas_max": 248000,
+  "nota": "Muy competido (MX IMSS sobre todo); varios outliers: 248k y 207k. Total 43."
+ },
+ {
+  "titulo": "Qué hacer con tus ahorros a los 55 años: 8 decisiones antes de jubilarte",
+  "query": "ahorros jubilación",
+  "competidores_es": 10,
+  "competidores": [
+   "CRONICAS DE LA VIDA REAL",
+   "Las Cuentas de Paco",
+   "Allison Saving Squad",
+   "Seguros en Alemania",
+   "Enplazando",
+   "Pepe Tu Amigo Financiero",
+   "Percheros oficial",
+   "Ignacio Silvestre",
+   "STOP Formación",
+   "Sin Letra Chica"
+  ],
+  "vistas_max": 46000,
+  "nota": "Total 14. Excluidos noticias y Yelenis Reina. Máximo 46k de 'Tengo 50 años: cuánto ahorrar'."
+ },
+ {
+  "titulo": "7 frases que nunca debes decir a tus hijos adultos",
+  "query": "hijos adultos",
+  "competidores_es": 7,
+  "competidores": [
+   "Raffy - Relaciones más sanas",
+   "Adriana Ruiz",
+   "Entre-vistas Eliu Ramos",
+   "Henry",
+   "Inspiración Estilo César",
+   "Historias Ocultas TV",
+   "Nectar Books"
+  ],
+  "vistas_max": 34000,
+  "nota": "34000 es humor (Dan Rojas, no cuenta); en consejos puros el máximo es 392. Total 143, vistas muy bajas."
+ },
+ {
+  "titulo": "Las 9 apps que todo mayor de 60 debería tener en el móvil",
+  "query": "apps mayores",
+  "competidores_es": 0,
+  "competidores": [],
+  "vistas_max": 0,
+  "nota": "Solo ruido de noticias (5 resultados, ninguno on-topic). 0 válido; también puede indicar demanda no cubierta."
+ },
+ {
+  "titulo": "10 trucos para pagar menos en el supermercado siendo jubilado",
+  "query": "supermercado jubilado",
+  "competidores_es": 0,
+  "competidores": [],
+  "vistas_max": 0,
+  "nota": "0 resultados con la query corta."
+ },
+ {
+  "titulo": "10 gastos que debes eliminar al jubilarte para vivir tranquilo",
+  "query": "gastos jubilarte",
+  "competidores_es": 3,
+  "competidores": [
+   "Los Años que Cuentan",
+   "Las Cuentas de Paco",
+   "Don Dinero"
+  ],
+  "vistas_max": 8000,
+  "nota": "4 resultados; los 3 canales son faceless de finanzas para jubilados, buen indicador de nicho."
+ },
+ {
+  "titulo": "7 hábitos de las personas mayores que envejecen felices",
+  "query": "hábitos felices",
+  "competidores_es": 11,
+  "competidores": [
+   "Un Caballero Estoico",
+   "El gran estoico",
+   "Psicología Después de los 60",
+   "Productividad Japonesa",
+   "Jim Rohn",
+   "Manantial Estoico",
+   "The Happiness Journal",
+   "Aurelio Infinito",
+   "Sentir para Sanar",
+   "Yokoi Kenji 2026",
+   "Disciplina y Alma"
+  ],
+  "vistas_max": 62000,
+  "nota": "Tema dominado por estoicismo/autoayuda; solo 1 canal orientado a 60+ (24 vistas)."
+ },
+ {
+  "titulo": "Testamento: 6 errores que destruyen a la familia después de tu muerte",
+  "query": "testamento errores",
+  "competidores_es": 2,
+  "competidores": [
+   "Derechos y Patrimonio",
+   "Loigica"
+  ],
+  "vistas_max": 2000,
+  "nota": "Solo 2 resultados; Loigica marginal (EE.UU.)."
+ },
+ {
+  "titulo": "7 reformas baratas que dan valor a tu casa si tienes más de 50",
+  "query": "reformas baratas",
+  "competidores_es": 0,
+  "competidores": [],
+  "vistas_max": 0,
+  "nota": "2 resultados, ambos ruido (casa en Lombok, política)."
+ },
+ {
+  "titulo": "Por qué cuesta tanto hacer amigos después de los 60 (y cómo lograrlo)",
+  "query": "hacer amigos",
+  "competidores_es": 1,
+  "competidores": [
+   "Psicología Online Avanzada"
+  ],
+  "vistas_max": 93,
+  "nota": "215 resultados pero casi todo infantil/gaming/ASMR; solo 1 orientado a adultos mayores."
+ }
+]
